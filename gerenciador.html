@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha carteira digital</title>
+    <link rel="stylesheet" href="gerenciador.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <h1>MINHA CARTEIRA DIGITAL</h1>
+    <div class="visualizar">
+        <div class="entrada">
+            <h2>Entradas</h2>
+            <h3 id="valorEntrada"></h3>
+        </div>
+        <div class="saida">
+            <h2>Saídas</h2>
+            <h3 id="valorSaida"></h3>
+        </div>
+        <div class="saldo">
+            <h2>Saldo</h2>
+            <h3 id="valorSaldo"></h3>
+        </div>
+    </div>
+    <div class="historico">
+        <h4>Histórico</h4>
+        <div class="historicoEntrada">
+            <i class="fa-solid fa-up-long"></i>
+            <div class="texto">
+                <h5>Entradas</h5>
+                <ul id="listaEntrada"></ul>
+            </div>
+        </div>
+        <div class="historicoSaida">
+            <i class="fa-solid fa-down-long"></i>
+            <div class="texto">
+                <h5>Saídas</h5>
+                <ul id="listaSaida"></ul>
+            </div>
+        </div>
+    </div>
+    <div class="infos">
+        <div class="infoInputs">
+        <div class="boxDescricao">
+        <label for="descricao">Descricao</label>
+        <input type="text" id="descricao" name="descricao">
+        </div>
+        <div class="boxValor">
+        <label for="valorTransacao">Valor</label>
+        <input type="number" id="valorTransacao" name="valorTransacao">
+        </div>
+        </div>
+        <div class="infoBotoes">
+            <button id="adicionarEntrada" onclick="AdicionarEntrada()">Adicionar Entrada</button>
+            <button id="adicionarSaida" onclick="AdicionarSaida()">Adicionar Saída</button>
+        </div>
+    </div>
+    <script src="gerenciador.js"></script>
+</body>
+</html>

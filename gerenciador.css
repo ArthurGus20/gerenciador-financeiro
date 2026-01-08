@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: lightgray;
+}
+h1 {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    color: black;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.visualizar {
+    margin: 0 auto;
+    width: 650px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.entrada {
+    width: 200px;
+    height: 80px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+.visualizar h2 {
+    font-size: 20px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.632);
+}
+.saida {
+    width: 200px;
+    height: 80px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+.saldo {
+    width: 200px;
+    height: 80px;
+    border: 2px solid rgba(0, 0, 0, 0.055);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.201);
+    text-align: center;
+    border-radius: 10px;
+}
+.historico {
+    background-color: white;
+    width: 650px;
+    height: 300px;
+    margin: 0 auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: auto;
+}
+.historico h4 {
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    color: rgba(0, 0, 0, 0.632);
+}
+.historicoEntrada, .historicoSaida {
+    margin-left: 20px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: row;
+    
+    /* ADICIONE ESTA LINHA: */
+    align-items: flex-start; 
+}
+.historicoEntrada h5, .historicoSaida h5 {
+    margin-left: 5px;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.632);
+}
+.fa-up-long {
+    color: green;
+    background-color: rgba(4, 254, 4, 0.295);
+    border-radius: 30%;
+    padding: 10px;
+}
+.fa-down-long {
+    color: red;
+    background-color: rgba(255, 0, 0, 0.295);
+    border-radius: 30%;
+    padding: 10px;
+}
+#valor {
+    margin-left: auto; /* Empurra o valor para a extrema direita */
+    margin-right: 20px; /* Dá um respiro da borda direita */
+    font-weight: bold; /* Opcional: deixa o valor mais visível */
+}
+
+#listaSaida li,
+#listaEntrada li {
+    list-style: none;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+}
+.infos {
+    max-width: 650px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    border-radius: 10px;
+    height: 200px;
+}
+.infoInputs {
+    display: flex;
+    flex-direction: row;
+    margin-left: 20px;
+    margin-top: 20px;
+    justify-content: space-around;
+}
+.boxDescricao,
+.boxValor {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+}
+label {
+    margin-bottom: 5px;
+    color: rgba(0, 0, 0, 0.632);
+}
+input[type="text"], input[type="number"] {
+    width: 250px;
+    height: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.178);
+    border-radius: 5px;
+    padding-left: 10px;
+}
+#adicionarEntrada {
+    width: 250px;
+    height: 40px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+#adicionarSaida {
+    width: 250px;
+    height: 40px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.infoBotoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+/* No arquivo gerenciador.css */
+
+#valorEntrada {
+    color: green;
+    font-weight: bold;
+    font-size: 1.5rem; /* Aumenta a letra */
+}
+
+#valorSaida {
+    color: red;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+#valorSaldo {
+    /* Você pode dar uma cor padrão, mas lembre que o JS 
+       está mudando a cor dele dinamicamente no seu código */
+    font-size: 2rem; 
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+/* Estiliza qualquer li que esteja dentro das listas */
+#listaEntrada li, 
+#listaSaida li {
+    background-color: #f0f0f0; /* Fundo cinza claro */
+    margin-bottom: 10px;       /* Espaço entre eles */
+    padding: 10px;             /* Espaço interno */
+    border-radius: 5px;        /* Bordas arredondadas */
+    display: flex;             /* Para alinhar texto e botão */
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombrainha chique */
+    transition: transform 0.2s; /* Animação suave */
+}
+
+/* Efeito ao passar o mouse */
+#listaEntrada li:hover, 
+#listaSaida li:hover {
+    transform: scale(1.02); /* Aumenta um pouquinho */
+    background-color: white;
+}
+.btn-delete {
+    background-color: transparent;
+    border: none;
+    color: red;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0.5; /* Meio transparente */
+    transition: opacity 0.3s;
+}
+
+.btn-delete:hover {
+    opacity: 1; /* Totalmente visível ao passar o mouse */
+    background-color: rgba(255, 0, 0, 0.1);
+    border-radius: 50%;
+}
